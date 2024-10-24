@@ -1,6 +1,6 @@
 # Intro to Unity - STS (2024)
 
-**Learning Objectives** 🎯
+### Learning Objectives 🎯
 * [ ] Learn about Unity's basic architecture:
 * [ ] Understand & move around in Unity Scenes
 * [ ] Create GameObjects & Materials
@@ -10,7 +10,7 @@
 
 ---
 
-## Troubleshooting Guide 🐞
+### Troubleshooting Guide 🐞
 
 You can of course ask one of your lovely STS guides for help if you get stuck at any point during this demo, but there are often more of you then there are of us!
 
