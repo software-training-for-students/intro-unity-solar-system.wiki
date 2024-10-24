@@ -1,5 +1,3 @@
-# 
-
 ## Learning Objectives 🎯
 * [ ] Learn about Unity's basic architecture:
 * [ ] Understand & move around in Unity Scenes
