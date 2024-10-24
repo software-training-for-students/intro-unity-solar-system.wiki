@@ -1,4 +1,4 @@
-# STS Intro to Unity: Solar System Activity
+# 
 
 ## Learning Objectives 🎯
 * [ ] Learn about Unity's basic architecture:
