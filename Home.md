@@ -1,4 +1,4 @@
-# Intro to Unity - STS (2024)
+# Intro to Unity - STS
 
 ### Learning Objectives 🎯
 * [ ] Learn about Unity's basic architecture:
